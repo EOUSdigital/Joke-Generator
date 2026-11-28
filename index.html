@@ -3,58 +3,42 @@
     <head>
         <meta charset="UTF-8">
         <meta name="viewport" content="width=device-width, initial-scale=1.0">
-        <title>Asynchronous</title>
+        <title>Joke Generator</title>
+
+        <link rel="apple-touch-icon" sizes="180x180" href="./img/favicon_io/apple-touch-icon.png">
+        <link rel="icon" type="image/png" sizes="32x32" href="./img/favicon_io/favicon-32x32.png">
+        <link rel="icon" type="image/png" sizes="16x16" href="./img/favicon_io/favicon-16x16.png">
+        <link rel="manifest" href="/site.webmanifest">
+
+        <link rel="stylesheet" href="./css/style.css">
     </head>
     <body>
-        <header>
-            <nav></nav>
+        <header id="header">
+            <nav id="nav">EOUS</nav>
         </header>
-        <main>
-            <h1>Joke Generator</h1>
+        <main id="main">
+            <h1 class="main-h1">Joke Generator</h1>
             <p>First version — functional requirements</p>
-            <section>
+            <section id="main-section">
                 <h3>Your daily dose of humour!</h3>
                 <output id="display">Your joke will appear here...</output>
                 
-                <button type="button" id="button">Get Another Joke</button>
+                <button type="button" id="button" class="animated-interaction">
+                    <span class="top-key"></span>
+                    <span class="text">Get Another Joke</span>
+                    <span class="bottom-key-1"></span>
+                    <span class="bottom-key-2"></span>
+                </button>
             </section>
         </main>
+        <footer id="footer">
+            <p href="#trademark" class="trademark"> &copy; <span id="year"></span> EOUS Creative. All rights reserved.</p>
+        </footer>
+        <script src="./js/script.js"></script>
     </body>
 </html>
 
-<!--
-<section>
-    <ol>
-        <p>For this first version, the application is following this sequence:</p>
-        <li>User clicks the button.</li>
-        <li>The click handler disables the button and starts a GET request.</li>
-        <li>The browser waits for the server response without reloading the page.</li>
-        <li>When the response arrives, JavaScript checks its HTTP status.</li>
-        <li>If the status is successful, JavaScript extracts the joke and displays it.</li>
-        <li>If the status indicates an HTTP error, JavaScript displays a friendly error message.</li>
-        <li>If a network error occurs, JavaScript displays a different friendly message.</li>
-        <li>The button is enabled again when the request finishes, whether it succeeded or failed.</li>
-    </ol>
-</section>
-<section>
-    <h2></h2>
-    <p>The project will be approached following these stages:</p>
-    <ol>
-        <li><b>Define the requirements</b></li>
-        <p>Establish what the Joke Generator should do from the user's perspective.</p>
-        <li><b>Understand the API</b></li>
-        <p>Identify a suitable joke API, its endpoint, the response format and whether it permits browser requests.</p>
-        <li><b>Plan the application</b></li>
-        <p>Decide what the user interface needs, what triggers the request and how the response will be displayed.</p>
-        <li><b>Write pseudocode</b></li>
-        <p>Describe the application logic in plain English. We will review it before you write JavaScript.</p>
-        <li><b>Implement and test</b></li>
-        <p>Build the application incrementally, test successful responses and investigate failures.</p>
-        <li><b>Review the result</b></li>
-        <p>Evaluate whether the application works reliably and whether the code is understandable and maintainable.</p>
-    </ol>
-</section>
--->
+
 
 
 
