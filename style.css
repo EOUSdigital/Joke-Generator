@@ -1,0 +1,662 @@
+:root {
+    /* --- 1. Primitive tokens --- */
+    
+    /* White  */
+    --color-primary-white: #ffffff;
+
+    /* Black */
+    --color-primary-black: #000000;
+
+    /* Primary color — full 50–950 scale */
+    --color-primary-50: #f9faff;
+    --color-primary-100: #eef1ff;
+    --color-primary-200: #d9dfff;
+    --color-primary-300: #b9c3ff;
+    --color-primary-400: #8e9aff;
+    --color-primary-500: #6668ff;
+    --color-primary-600: #4f46e5;
+    --color-primary-700: #3d2ec1;
+    --color-primary-800: #2b1497;
+    --color-primary-900: #1b006f;
+    --color-primary-950: #0c0041;
+
+    /* Accent */
+    --color-accent-50: #faffd3;
+    --color-accent-100: #f0f7a7;
+    --color-accent-200: #dce546;
+    --color-accent-300: #c3cc00;
+    --color-accent-400: #a2a800;
+    --color-accent-500: #7e8300;
+    --color-accent-600: #656900;
+    --color-accent-700: #4f5200;
+    --color-accent-800: #373a00;
+    --color-accent-900: #242600;
+    --color-accent-950: #121300;
+
+    /* Neutral */
+    --color-neutral-50: #f9fafd;
+    --color-neutral-100: #f0f1f7;
+    --color-neutral-200: #dfe1ea;
+    --color-neutral-300: #c4c7d3;
+    --color-neutral-400: #a1a4b2;
+    --color-neutral-500: #7d7f8e;
+    --color-neutral-600: #636573;
+    --color-neutral-700: #4d4f5b;
+    --color-neutral-800: #353742;
+    --color-neutral-900: #22232c;
+    --color-neutral-950: #101117;
+
+    /* Success */
+    --color-success-50: #effff2;
+    --color-success-100: #d9fee1;
+    --color-success-200: #b5f7c6;
+    --color-success-300: #84e7a1;
+    --color-success-400: #4dcc7a;
+    --color-success-500: #00ab57;
+    --color-success-600: #008844;
+    --color-success-700: #006a34;
+    --color-success-800: #004a22;
+    --color-success-900: #003014;
+    --color-success-950: #001707;
+
+    /* Warning */
+    --color-warning-50: #fff9f1;
+    --color-warning-100: #ffecd3;
+    --color-warning-200: #ffd191;
+    --color-warning-300: #f2a618;
+    --color-warning-400: #ca8900;
+    --color-warning-500: #9f6b00;
+    --color-warning-600: #805500;
+    --color-warning-700: #664200;
+    --color-warning-800: #492f00;
+    --color-warning-900: #311e00;
+    --color-warning-950: #1b0f00;
+
+    /* Danger */
+    --color-danger-50: #fff8f7;
+    --color-danger-100: #ffeeeb;
+    --color-danger-200: #ffd8d3;
+    --color-danger-300: #ffb4ab;
+    --color-danger-400: #ff7b6f;
+    --color-danger-500: #ea3d38;
+    --color-danger-600: #c80b18;
+    --color-danger-700: #9f000d;
+    --color-danger-800: #720007;
+    --color-danger-900: #4d0003;
+    --color-danger-950: #2a0001;
+
+    /* Info */
+    --color-info-50: #f6fbff;
+    --color-info-100: #e8f4ff;
+    --color-info-200: #cbe6ff;
+    --color-info-300: #9ad0ff;
+    --color-info-400: #4ab0ff;
+    --color-info-500: #008cdd;
+    --color-info-600: #006fb1;
+    --color-info-700: #00578c;
+    --color-info-800: #003d64;
+    --color-info-900: #002743;
+    --color-info-950: #001324;
+
+    /* --- 2. Semantic tokens (purpose-named, point to primitives) --- */
+    /* Text */
+    --color-text-primary: var(--color-neutral-700);
+    --color-text-secondary: var(--color-neutral-900);
+    --color-text-muted: var(--color-neutral-300);
+
+    /* Link */
+    --color-link: #1a65a6;
+    --color-link-hover: #0f385c;
+    --color-link-visited: var(--color-primary-900);
+    --color-link-active: var(--color-primary-charcoal);
+
+    /* Border */
+    --color-border: var(--color-neutral-200);
+    --color-border-strong: var(--color-neutral-300);
+
+    /* Background  */
+    --color-background: var(--color-neutral-50);
+    --color-background-subtle: var(--color-neutral-100);
+    --color-background-muted: var(--color-neutral-200);
+    --color-surface: #ffffff;
+    --color-surface-raised: #ffffff;
+    --color-fg: var(--color-neutral-900);
+    --color-fg-muted: var(--color-neutral-600);
+    --color-fg-subtle: var(--color-neutral-500);
+
+    --color-ring: var(--color-primary-500);
+
+    --color-brand: var(--color-primary-600);
+    --color-brand-hover: var(--color-primary-700);
+    --color-brand-active: var(--color-primary-800);
+    --color-brand-subtle: var(--color-primary-50);
+    --color-brand-fg: #ffffff;
+
+    --color-accent: var(--color-accent-500);
+    --color-accent-hover: var(--color-accent-600);
+    --color-accent-subtle: var(--color-accent-50);
+    --color-accent-fg: #ffffff;
+
+    --color-success: var(--color-success-600);
+    --color-success-subtle: var(--color-success-50);
+    --color-success-fg: var(--color-success-800);
+
+    --color-warning: var(--color-warning-600);
+    --color-warning-subtle: var(--color-warning-50);
+    --color-warning-fg: var(--color-warning-800);
+
+    --color-danger: var(--color-danger-600);
+    --color-danger-subtle: var(--color-danger-50);
+    --color-danger-fg: var(--color-danger-800);
+
+    --color-info: var(--color-info-600);
+    --color-info-subtle: var(--color-info-50);
+    --color-info-fg: var(--color-info-800);
+
+
+    /* --- 3. ACCESSIBILITY NAVIGATION TOKENS --- */
+    /* High-contrast solid loop that remains visible across all container themes */
+    --focus-ring: 0 0 0 0.188rem var(--color-neutral-900), 0 0 0 0.375rem var(--color-neutral-500);
+
+    /* --- 4. TIMING & MOTION TOKENS --- */
+    --transition-fast: 150ms ease;
+    --transition-normal: 250ms cubic-bezier(0.4, 0, 0.2, 1);
+    --transition-slow: 400ms ease;
+    
+    --duration-fast: 150ms;
+    --duration-normal: 300ms;
+    --duration-slow: 500ms;
+
+    --ease-standard: cubic-bezier(0.2, 0, 0, 1);
+    --ease-emphasized: var(--ease-standard); /* Point to base standard token to avoid duplication */
+    --ease-decelerate: cubic-bezier(0, 0, 0, 1);
+    --ease-accelerate: cubic-bezier(0.3, 0, 1, 1);
+    --ease-linear: linear; 
+
+    --slider-fade-duration: 700ms;
+    --slider-fade-timing: ease-in-out;
+    --slider-fade-delay: 0s;
+
+    --caption-animation-duration: 900ms;
+    --caption-animation-delay: 250ms;
+    --caption-animation-timing: ease-out;
+
+    --motion-distance-none: 0;
+    --motion-distance-xs: 1rem;
+    --motion-distance-sm: 2rem;
+    --motion-distance-md: 4rem;
+    --motion-distance-lg: 6rem;
+    --motion-distance-xl: 8rem;
+
+    /* --- 5. LAYOUT & Spacing design tokens --- */
+    --container-max: 96rem;
+    --header-height: 4rem;
+    --input-height: 2.5rem;
+
+    --spacing-xxs: 0.25rem;
+    --spacing-xs: 0.5rem;
+    --spacing-sm: 0.75rem;
+    --spacing-md: 1rem;
+    --spacing-lg: 1.5rem;
+    --spacing-xl: 2rem;
+    --spacing-2xl: 3rem;
+    --spacing-3xl: 4rem;
+    --spacing-4xl: 5rem;
+    
+    --gutter: 1rem;
+
+    /* Border radius tokens */
+    --radius-sm: 0.188rem;
+    --radius-md: 0.375rem;
+    --radius-lg: 0.5rem;
+    --radius-xl: 0.75rem;
+    --radius-2xl:  1.5rem;
+    --radius-full: 9999px; /* Replaced magic rem value with standard browser absolute circle clipping */
+
+    /* --- 6. Shadow design tokens --- */
+    --shadow-sm: 0 0.0625rem 0.125rem rgba(3, 3, 3, 0.12), 0 0 0.125rem rgba(3, 3, 3, 0.06);
+    --shadow-md: 0 0.25rem 0.5rem rgba(3, 3, 3, 0.12), 0 0 0.25rem rgba(3, 3, 3, 0.06);
+    --shadow-lg: 0 0.5rem 1rem rgba(3, 3, 3, 0.16), 0 0 0.375rem rgba(3, 3, 3, 0.08);
+    --shadow-xl: 0 1rem 2rem rgba(3, 3, 3, 0.16), 0 0 0.5rem rgba(3, 3, 3, 0.1);
+
+    /* --- 7. Typography design tokens --- */
+    --font-main: 'Atkinson Hyperlegible', system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", "Roboto", "Oxygen", "Ubuntu", "Cantarell", "Fira Sans", "Droid Sans", "Helvetica Neue", sans-serif;
+
+    --font-size-xs: 0.75rem;
+    --font-size-sm: 0.875rem;
+    --font-size-md: 1rem;
+    --font-size-lg: 1.125rem;
+    --font-size-xl: 1.25rem;
+    --font-size-2xl: 1.5rem;
+    --font-size-3xl: 2rem;
+    --font-size-4xl: 3rem;
+
+    --font-weight-light: 300;
+    --font-weight-medium: 500;
+    --font-weight-semibold: 600;
+    --font-weight-bold: 700;
+
+    --line-height-tight: 1.3;
+    --line-height-normal: 1.5;
+
+    /* --- 8. RESPONSIVE BREAKPOINTS --- */
+    --breakpoint-sm: 30rem;
+    --breakpoint-md: 48rem;
+    --breakpoint-lg: 64rem;
+    --breakpoint-xl: 80rem;
+    --breakpoint-2xl: 96rem;
+
+    /* --- 9. LAYER INDEXES (Z-INDEX) --- */
+    --z-xs: 100;
+    --z-sm: 200;
+    --z-md: 300;
+    --z-lg: 400;
+    --z-dropdown: 500;
+    --z-modal: 600;
+    --z-tooltip: 1000;
+}
+
+/* --- Dark mode — only semantic tokens change --- */
+.dark, [data-theme="dark"] {
+    --color-background: var(--color-neutral-950);
+    --color-background-subtle: var(--color-neutral-900);
+    --color-background-muted: var(--color-neutral-800);
+
+    --color-surface: var(--color-neutral-900);
+    --color-surface-raised: var(--color-neutral-800);
+
+    --color-fg: var(--color-neutral-50);
+    --color-fg-muted: var(--color-neutral-300);
+    --color-fg-subtle: var(--color-neutral-400);
+    
+    --color-border: var(--color-neutral-800);
+    --color-border-strong: var(--color-neutral-700);
+    
+    --color-ring: var(--color-primary-400);
+    
+    --color-brand: var(--color-primary-300);
+    --color-brand-hover: var(--color-primary-200);
+    --color-brand-active: var(--color-primary-100);
+    --color-brand-subtle: var(--color-primary-950);
+    --color-brand-fg: #0a0a0a;
+    
+    --color-accent: var(--color-accent-300);
+    --color-accent-hover: var(--color-accent-200);
+    --color-accent-subtle: var(--color-accent-950);
+    --color-accent-fg: #0a0a0a;
+    
+    --color-success: var(--color-success-500);
+    --color-success-subtle: var(--color-success-950);
+    --color-success-fg: var(--color-success-300);
+
+    --color-warning: var(--color-warning-500);
+    --color-warning-subtle: var(--color-warning-950);
+    --color-warning-fg: var(--color-warning-300);
+
+    --color-danger: var(--color-danger-500);
+    --color-danger-subtle: var(--color-danger-950);
+    --color-danger-fg: var(--color-danger-300);
+
+    --color-info: var(--color-info-500);
+    --color-info-subtle: var(--color-info-950);
+    --color-info-fg: var(--color-info-300);
+}
+
+/* --- 1. GLOBAL BOX-SIZING & BASE RESET --- */
+*,
+*::before,
+*::after {
+    box-sizing: border-box;
+}
+
+/* Clear margins and paddings only on actual layout tags */
+* {
+    margin: 0;
+    padding: 0;
+}
+
+/* --- 2. GLOBAL LINK ACCESSIBILITY POLICY --- */
+a {
+    /* Keep underlines active on regular text anchors to meet contrast/usability guidelines */
+    text-decoration: underline;
+    /* Cleaner visual spacing */
+    text-underline-offset: 0.15em; 
+}
+
+/* Remove underlines safely *only* on components where text intent is completely obvious */
+nav a,
+.button,
+.sidebar-link {
+    text-decoration: none;
+}
+
+/* --- 3. ROOT CANVAS LAYOUT --- */
+html {
+    height: 100%;
+    overflow-x: hidden;
+    /* 'auto' prevents scroll-snapping issues and honors user prefers-reduced-motion settings */
+    scroll-behavior: auto; 
+}
+
+body {
+    display: grid;
+    /* Automatically creates a perfect Header -> Main Content -> Footer structure */
+    grid-template-rows: auto 1fr auto;
+
+    /* Uses dynamic viewport metrics to stop mobile browser bar clipping */
+    min-height: 100dvh;
+
+    /* Primary accessible variable at the front of the system stack */
+    font-family: var(--font-main);
+    
+    /* Highly accessible text distribution configurations */
+    font-size: var(--font-size-lg);
+    line-height: var(--line-height-normal);
+    
+    /* Semantic token hooks */
+    background-color: var(--color-background);
+    color: var(--color-text-primary);
+}
+
+/* --- 4. INTERACTIVE ACCESSIBILITY FOCUS RULES --- */
+a:focus,
+button:focus,
+input:focus,
+select:focus,
+textarea:focus {
+    /* Use the high-contrast yellow/dark ring token you constructed */
+    box-shadow: var(--focus-ring);
+    /* Remove default browser outlines to prevent overlapping double borders */
+    /* outline: none; */
+}
+
+
+/* HEADER */
+#header {
+    position: relative;
+    z-index: 1;
+    width: 100%;
+    text-align: center;
+    color: var(--color-primary-black);
+    padding: var(--spacing-sm);
+
+    background: linear-gradient(
+        to bottom,
+        var(--color-accent-300) 0%,
+        var(--color-accent-300) 65%,
+        var(--color-neutral-50) 100%
+    );
+}
+
+#nav {
+    font-size: var(--font-size-2xl);
+    font-weight: bold;
+    font-family: 'Caveat', cursive;
+}
+
+/* MAIN */
+#main {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    flex-direction: column;
+
+    width: 100%;
+    padding: var(--spacing-md);
+    max-width: var(--container-max);
+    margin: 0 auto;
+    /* border: 1px red solid; */
+}
+
+#main-section {
+    display: flex;
+    align-items: center;
+    flex-direction: column;
+    width: 100%;
+    max-width: 40rem;
+    margin: var(--spacing-xl) 0;
+    /* border: 1px blue solid; */
+}
+
+#display {
+    display: block;
+    text-align: center;
+    box-sizing: border-box;
+    width: 100%;
+    height: 20rem;
+    margin: 2.5em 0 1em;
+    padding: 2.5em 1.5em;
+    background-color: var(--color-neutral-100);
+    border-radius: var(--radius-md);
+    overflow-y: auto;
+    /* border: 1px green solid; */
+}
+
+/* --- Components --- */
+
+/* H1 */
+
+.main-h1 {
+    position: relative;
+    margin: 0;
+    padding: 0;
+    font-size: 3em;
+    color: transparent;
+    text-transform: uppercase;
+}
+
+.main-h1 span:nth-child(1){
+    position: absolute;
+    top:0;
+    left:0;
+    color: #000;
+    transition: 0.7s;
+    clip-path: polygon(0 0, 100% 0, 100% 50%, 0 50%);
+    overflow: hidden;
+}
+
+.main-h1:hover span:nth-child(1){
+    transform: translateY(-18px); 
+}
+
+.main-h1 span:nth-child(2){
+    position: absolute;
+    top:0;
+    left:0;
+    color: #000;
+    transition: 0.7s;
+    clip-path: polygon(0 50%, 100% 50%, 100% 100%, 0 100%);
+    overflow: hidden;
+}
+
+.main-h1:hover span:nth-child(2){
+    transform: translateY(18px); 
+}
+
+.main-h1 span:nth-child(3){
+    position: absolute;
+    top: 50%;
+    left: 5%;
+    transform: translateY(-50%) scaleY(0);
+    width: 90%;
+    color: #000;
+    background:#ff0;
+    font-size: 0.25em;
+    font-weight: var(--font-weight-bold);
+    letter-spacing: 0.1em;
+    text-align: center;
+    padding-left: 20px;
+    margin-left: 5px;
+    transition: 0.7s;
+}
+
+.main-h1:hover span:nth-child(3){
+    transform:translateY(-50%) scaleY(1);
+}
+
+/* h3 */
+
+.scramble-text {
+    display: inline-block;
+    cursor: pointer;
+    text-align: center;
+    font-family: 'Courier New', Courier, monospace;
+    color: var(--color-neutral-800);
+    font-weight: 700;
+    font-size: 2em;
+}
+
+.scramble-text.scrambling {
+        color: var(--color-neutral-700);
+}
+
+@media (prefers-reduced-motion: reduce) {
+    .scramble-text {
+        transition: none;
+    }
+}
+
+/* BUTTON */
+
+.animated-interaction {
+    display: block;
+    position: relative;
+    text-align: center;
+    box-sizing: border-box;
+    background-color: transparent;
+    cursor: pointer;
+    
+    border: 0.15em solid var(--color-primary-black);
+    color: var(--color-primary-white);
+    padding: 1.25em 2em;
+    margin: 1.5em auto 0;
+    
+    width: 40%;
+    max-width: 15em;
+    min-width: 10em;
+
+    border-radius: 0;
+    font-size: 0.7em;
+    letter-spacing: 0.05em;
+    font-weight: var(--font-weight-semibold);
+
+    overflow: visible;
+    text-decoration: none;
+    text-transform: none;
+    user-select: none;
+
+    transition: background-color 0.3s ease-in-out, color 0.3s ease-in-out;
+}
+
+.animated-interaction::before {
+    position: absolute;
+    content: " ";
+    width: 1.8em;
+    height: 0.15em;
+    top: 50%;
+    left: 1.5em;
+    
+    background: black;
+    transform-origin: center;
+    transform: translateY(-50%);
+    transition: background 0.3s linear, width 0.3s linear;
+}
+
+.animated-interaction .text {
+    display: block;
+    white-space: nowrap;
+    color: black;
+    padding-left: 1.8em;
+    font-size: 0.9em;
+    line-height: 1.4em;
+    text-align: center;
+    text-decoration: none;
+    text-transform: uppercase;
+    transition: all 0.3s ease-in-out;
+}
+
+.animated-interaction .top-key {
+    position: absolute;
+    height: 0.125em;
+    width: 1.8em;
+    top: -0.125em;
+    left: 0.625em;
+    background: #e8e8e8;
+    transition: width 0.7s ease-out, left 0.5s ease-out;
+}
+
+.animated-interaction .bottom-key-1 {
+    position: absolute;
+    height: 0.125em;
+    width: 1.8em;
+    bottom: -0.125em;
+    right: 1.875em;
+    background: #e8e8e8;
+    transition: width 0.7s ease-out, right 0.5s ease-out;
+}
+
+.animated-interaction .bottom-key-2 {
+    position: absolute;
+    height: 0.125em;
+    width: 0.625em;
+    bottom: -0.125em;
+    right: 0.625em;
+    background: #e8e8e8;
+    transition: width 0.7s ease-out, right 0.5s ease-out;
+}
+
+.animated-interaction:hover {
+    color: var(--color-primary-white);
+    background: var(--color-primary-black);
+}
+
+.animated-interaction:hover::before {
+    width: 0.9375em;
+    background: var(--color-primary-white);
+}
+
+.animated-interaction:hover .text {
+    color: var(--color-primary-white);
+    padding-left: 1.5em;
+}
+
+.animated-interaction:hover .top-key {
+    left: -0.125em;
+    width: 0em;
+}
+
+.animated-interaction:hover .bottom-key-1,
+.animated-interaction:hover .bottom-key-2 {
+    right: 0em;
+    width: 0em;
+}
+
+.animated-interaction:disabled {
+    cursor: not-allowed;
+    opacity: 0.6;
+}
+
+/* FOOTER */
+
+#footer {
+    position: relative;
+    width: 100%;
+    z-index: 1;
+    text-align: center;
+    padding: var(--spacing-md);
+    color: var(--color-primary-black);
+    background-color: var(--color-warning-400);
+
+    background: linear-gradient(
+        to top,
+        var(--color-warning-400) 0%,
+        var(--color-warning-400) 65%,
+        var(--color-neutral-50) 100%
+    );
+}
+
+#year {
+    color: #000000;
+    font-size: large;
+    
+}
