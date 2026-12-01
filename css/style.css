@@ -7,6 +7,8 @@
     /* Black */
     --color-primary-black: #000000;
 
+    --color-year-2027: #85CED1;
+
     /* Primary color — full 50–950 scale */
     --color-primary-50: #f9faff;
     --color-primary-100: #eef1ff;
@@ -373,13 +375,25 @@ textarea:focus {
 
 /* HEADER */
 #header {
-    position: fixed;
-    left: 0;
-    top: 0;
+    position: relative;
+    z-index: 1;
     width: 100%;
-    color: white;
     text-align: center;
-    background-color: var(--color-accent-300);
+    color: var(--color-primary-black);
+    padding: var(--spacing-sm);
+
+    background: linear-gradient(
+        to bottom,
+        var(--color-accent-300) 0%,
+        var(--color-accent-300) 65%,
+        var(--color-neutral-50) 100%
+    );
+}
+
+#nav {
+    font-size: var(--font-size-2xl);
+    font-weight: bold;
+    font-family: 'Caveat', cursive;
 }
 
 /* MAIN */
@@ -389,20 +403,21 @@ textarea:focus {
     justify-content: center;
     flex-direction: column;
 
-    max-width: var(--container-max);
     width: 100%;
-    margin: 0 auto;
     padding: var(--spacing-md);
-    border: 1px red solid;          /* Temporary development settings */
+    max-width: var(--container-max);
+    margin: 0 auto;
+    /* border: 1px red solid; */
 }
 
 #main-section {
     display: flex;
+    align-items: center;
     flex-direction: column;
     width: 100%;
     max-width: 40rem;
     margin: var(--spacing-xl) 0;
-    border: 1px blue solid;
+    /* border: 1px blue solid; */
 }
 
 #display {
@@ -410,13 +425,100 @@ textarea:focus {
     text-align: center;
     box-sizing: border-box;
     width: 100%;
-    height: 15rem;
-    padding: 2.5rem 1.5rem;
+    height: 20rem;
+    margin: 2.5em 0 1em;
+    padding: 2.5em 1.5em;
+    background-color: var(--color-neutral-100);
+    border-radius: var(--radius-md);
     overflow-y: auto;
-    border: 1px green solid;
+    /* border: 1px green solid; */
 }
 
 /* --- Components --- */
+
+/* H1 */
+
+.main-h1 {
+    position: relative;
+    margin: 0;
+    padding: 0;
+    font-size: 3em;
+    color: transparent;
+    text-transform: uppercase;
+}
+
+.main-h1 span:nth-child(1){
+    position: absolute;
+    top:0;
+    left:0;
+    color: #000;
+    transition: 0.7s;
+    clip-path: polygon(0 0, 100% 0, 100% 50%, 0 50%);
+    overflow: hidden;
+}
+
+.main-h1:hover span:nth-child(1){
+    transform: translateY(-18px); 
+}
+
+.main-h1 span:nth-child(2){
+    position: absolute;
+    top:0;
+    left:0;
+    color: #000;
+    transition: 0.7s;
+    clip-path: polygon(0 50%, 100% 50%, 100% 100%, 0 100%);
+    overflow: hidden;
+}
+
+.main-h1:hover span:nth-child(2){
+    transform: translateY(18px); 
+}
+
+.main-h1 span:nth-child(3){
+    position: absolute;
+    top: 50%;
+    left: 5%;
+    transform: translateY(-50%) scaleY(0);
+    width: 90%;
+    color: #000;
+    background:#ff0;
+    font-size: 0.25em;
+    font-weight: var(--font-weight-bold);
+    letter-spacing: 0.1em;
+    text-align: center;
+    padding-left: 20px;
+    margin-left: 5px;
+    transition: 0.7s;
+}
+
+.main-h1:hover span:nth-child(3){
+    transform:translateY(-50%) scaleY(1);
+}
+
+/* h3 */
+
+.scramble-text {
+    display: inline-block;
+    cursor: pointer;
+    text-align: center;
+    font-family: 'Courier New', Courier, monospace;
+    color: var(--color-neutral-800);
+    font-weight: 700;
+    font-size: 2em;
+}
+
+.scramble-text.scrambling {
+        color: var(--color-neutral-700);
+}
+
+@media (prefers-reduced-motion: reduce) {
+    .scramble-text {
+        transition: none;
+    }
+}
+
+/* BUTTON */
 
 .animated-interaction {
     display: block;
@@ -531,31 +633,31 @@ textarea:focus {
     width: 0em;
 }
 
-
-
-#nav {
-    margin: var(--spacing-md);
+.animated-interaction:disabled {
+    cursor: not-allowed;
+    opacity: 0.6;
 }
 
 /* FOOTER */
 
 #footer {
-    position: fixed;
-    left: 0;
-    bottom: 0;
+    position: relative;
     width: 100%;
-    color: white;
+    z-index: 1;
     text-align: center;
-    background-color: var(--color-warning-400);
+    padding: var(--spacing-md);
+    color: var(--color-primary-black);
+
+    background: linear-gradient(
+        to top,
+        var(--color-year-2027) 0%,
+        var(--color-year-2027) 65%,
+        var(--color-neutral-50) 100%
+    );
 }
 
 #year {
-    margin: var(--spacing-sm);
     color: #000000;
     font-size: large;
     
-}
-
-.trademark {
-    margin: var(--spacing-md);
 }
