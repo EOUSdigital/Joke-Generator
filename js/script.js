@@ -59,7 +59,7 @@ button.addEventListener("click", () => {
     };
 
     xhttp.send();
-})
+});
 
 
 // FOOTER
@@ -70,7 +70,53 @@ button.addEventListener("click", () => {
     yearElement.textContent = new Date().getFullYear();
 })();
 
+// Animated text with scramble effect
 
+(function () {
+    const chars = "ABCDEFGHIJKLMNOPQRSTUVWXYZabcdefghijklmnopqrstuvwxyz0123456789!@#$%&*?";
+
+    function runScramble(el) {
+        if (!el) return;
+        let iteration = 0;
+        const originalText = el.dataset.value || el.innerText;
+        clearInterval(el.interval);
+        el.classList.add("scrambling");
+
+        el.interval = setInterval(() => {
+            el.innerText = originalText
+            .split("")
+            .map((char, index) => {
+                if (char === " ") return " ";
+                if (index < iteration) return originalText[index];
+                return chars[Math.floor(Math.random() * chars.length)];
+            })
+            .join("");
+
+            if (iteration >= originalText.length) {
+            clearInterval(el.interval);
+            el.classList.remove("scrambling");
+            }
+
+            iteration += 1 / 2;
+        }, 30);
+    }
+
+        function initScramble() {
+            const targets = document.querySelectorAll(".scramble-text");
+
+            targets.forEach((target) => {
+                    runScramble(target);
+                    setInterval(() => { runScramble(target); }, 8888);
+                });
+        }
+
+        // Safely runs whether the DOM is already loaded or still loading
+        if (document.readyState === "loading") {
+            document.addEventListener("DOMContentLoaded", initScramble);
+            } else {
+                initScramble();
+        }
+})();
 
 
 
